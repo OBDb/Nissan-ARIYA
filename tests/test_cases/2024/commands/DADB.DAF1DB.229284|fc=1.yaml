@@ -4,6 +4,9 @@ test_cases:
     ARIYA_TRACTION_BAT_CURRENT: -4.433
   response: 18DAF1DB0762928400001151
 - expected_values:
+    ARIYA_TRACTION_BAT_CURRENT: -63.743
+  response: 18DAF1DB076292840000F8FF
+- expected_values:
     ARIYA_TRACTION_BAT_CURRENT: 162.184
   response: 18DAF1DB07629284FFFD8678
 - expected_values:
@@ -12,9 +15,6 @@ test_cases:
 - expected_values:
     ARIYA_TRACTION_BAT_CURRENT: 63.044
   response: 18DAF1DB07629284FFFF09BC
-- expected_values:
-    ARIYA_TRACTION_BAT_CURRENT: 14.081
-  response: 18DAF1DB07629284FFFFC8FF
 - expected_values:
     ARIYA_TRACTION_BAT_CURRENT: 1.02
   response: 18DAF1DB07629284FFFFFC04
