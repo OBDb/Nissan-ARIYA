@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     ARIYA_FR_WHL_SPD: 0
   response: 18DAF12D05624B010000
+- expected_values:
+    ARIYA_FR_WHL_SPD: 3.99
+  response: 18DAF12D05624B01018F
