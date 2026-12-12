@@ -10,5 +10,5 @@ test_cases:
     ARIYA_ODO: 12800
   response: '76306620E01003200'
 - expected_values:
-    ARIYA_ODO: 29954
-  response: '76306620E01007502'
+    ARIYA_ODO: 30209
+  response: '76306620E01007601'
