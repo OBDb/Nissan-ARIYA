@@ -1,0 +1,26 @@
+command_id: DA2D.2D.224B02
+test_cases:
+- expected_values:
+    ARIYA_RL_WHL_SPD: 0
+  response: 18DAF12D05624B020000
+- expected_values:
+    ARIYA_RL_WHL_SPD: 45.73
+  response: 18DAF12D05624B0211DD
+- expected_values:
+    ARIYA_RL_WHL_SPD: 49.21
+  response: 18DAF12D05624B021339
+- expected_values:
+    ARIYA_RL_WHL_SPD: 53.66
+  response: 18DAF12D05624B0214F6
+- expected_values:
+    ARIYA_RL_WHL_SPD: 54
+  response: 18DAF12D05624B021518
+- expected_values:
+    ARIYA_RL_WHL_SPD: 55.23
+  response: 18DAF12D05624B021593
+- expected_values:
+    ARIYA_RL_WHL_SPD: 69.97
+  response: 18DAF12D05624B021B55
+- expected_values:
+    ARIYA_RL_WHL_SPD: 72.73
+  response: 18DAF12D05624B021C69
