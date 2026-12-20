@@ -4,8 +4,8 @@ test_cases:
     ARIYA_VSS: 0
   response: 18DAF1DA056220030000
 - expected_values:
-    ARIYA_VSS: 17.91
-  response: 18DAF1DA0562200306FF
+    ARIYA_VSS: 2.55
+  response: 18DAF1DA0562200300FF
 - expected_values:
     ARIYA_VSS: 167.13
   response: 18DAF1DA056220034149
