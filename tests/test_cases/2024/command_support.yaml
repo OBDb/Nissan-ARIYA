@@ -382,4 +382,5 @@ unsupported_commands_by_ecu:
   - DADB.0000DB.0105
   - DADB.0000DB.010C
   - DADB.0000DB.010D
+  - DADB.0000DB.0133
   - DADB.0000DB.015B
