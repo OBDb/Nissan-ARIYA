@@ -1,0 +1,14 @@
+command_id: DADB.DAF1DB.229007|fc=1
+test_cases:
+- expected_values:
+    ARIYA_HIGHEST_CELL_V_LEVEL: 3.76074
+  response: 18DAF1DB056290070F0B
+- expected_values:
+    ARIYA_HIGHEST_CELL_V_LEVEL: 3.76172
+  response: 18DAF1DB056290070F0C
+- expected_values:
+    ARIYA_HIGHEST_CELL_V_LEVEL: 3.7627
+  response: 18DAF1DB056290070F0D
+- expected_values:
+    ARIYA_HIGHEST_CELL_V_LEVEL: 3.76465
+  response: 18DAF1DB056290070F0F

@@ -1,0 +1,14 @@
+command_id: DADA.DAF1DA.2220FE|fc=1
+test_cases:
+- expected_values:
+    ARIYA_DC_BAT_V: 359.8
+  response: 18DAF1DA056220FE0E0E
+- expected_values:
+    ARIYA_DC_BAT_V: 360.8
+  response: 18DAF1DA056220FE0E18
+- expected_values:
+    ARIYA_DC_BAT_V: 360.9
+  response: 18DAF1DA056220FE0E19
+- expected_values:
+    ARIYA_DC_BAT_V: 361
+  response: 18DAF1DA056220FE0E1A

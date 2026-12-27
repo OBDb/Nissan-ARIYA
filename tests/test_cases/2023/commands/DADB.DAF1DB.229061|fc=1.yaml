@@ -1,0 +1,20 @@
+command_id: DADB.DAF1DB.229061|fc=1
+test_cases:
+- expected_values:
+    ARIYA_HVBAT_CELL_63_V: 3.7461
+  response: 18DAF1DB056290610EFC
+- expected_values:
+    ARIYA_HVBAT_CELL_63_V: 3.75196
+  response: 18DAF1DB056290610F02
+- expected_values:
+    ARIYA_HVBAT_CELL_63_V: 3.75781
+  response: 18DAF1DB056290610F08
+- expected_values:
+    ARIYA_HVBAT_CELL_63_V: 3.75977
+  response: 18DAF1DB056290610F0A
+- expected_values:
+    ARIYA_HVBAT_CELL_63_V: 3.76074
+  response: 18DAF1DB056290610F0B
+- expected_values:
+    ARIYA_HVBAT_CELL_63_V: 3.76172
+  response: 18DAF1DB056290610F0C

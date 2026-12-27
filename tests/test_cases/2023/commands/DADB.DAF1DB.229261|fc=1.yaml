@@ -1,0 +1,14 @@
+command_id: DADB.DAF1DB.229261|fc=1
+test_cases:
+- expected_values:
+    ARIYA_ABS_TIME_SINCE_FIRST: 1814732
+  response: 18DAF1DB066292611BB0CC
+- expected_values:
+    ARIYA_ABS_TIME_SINCE_FIRST: 1814733
+  response: 18DAF1DB066292611BB0CD
+- expected_values:
+    ARIYA_ABS_TIME_SINCE_FIRST: 1814734
+  response: 18DAF1DB066292611BB0CE
+- expected_values:
+    ARIYA_ABS_TIME_SINCE_FIRST: 1814735
+  response: 18DAF1DB066292611BB0CF
