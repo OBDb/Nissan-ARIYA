@@ -1,0 +1,17 @@
+command_id: DADB.DAF1DB.229006|fc=1
+test_cases:
+- expected_values:
+    ARIYA_HVBAT_V: 360.65625
+  response: 18DAF1DB076290060005A2A0
+- expected_values:
+    ARIYA_HVBAT_V: 360.75
+  response: 18DAF1DB076290060005A300
+- expected_values:
+    ARIYA_HVBAT_V: 360.84375
+  response: 18DAF1DB076290060005A360
+- expected_values:
+    ARIYA_HVBAT_V: 360.9375
+  response: 18DAF1DB076290060005A3C0
+- expected_values:
+    ARIYA_HVBAT_V: 361.03125
+  response: 18DAF1DB076290060005A420

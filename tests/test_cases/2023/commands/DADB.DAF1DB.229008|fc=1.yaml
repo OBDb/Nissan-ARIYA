@@ -1,0 +1,23 @@
+command_id: DADB.DAF1DB.229008|fc=1
+test_cases:
+- expected_values:
+    ARIYA_CELL_HIGHEST_V: 16
+  response: 18DAF1DB046290080F
+- expected_values:
+    ARIYA_CELL_HIGHEST_V: 20
+  response: 18DAF1DB0462900813
+- expected_values:
+    ARIYA_CELL_HIGHEST_V: 22
+  response: 18DAF1DB0462900815
+- expected_values:
+    ARIYA_CELL_HIGHEST_V: 36
+  response: 18DAF1DB0462900823
+- expected_values:
+    ARIYA_CELL_HIGHEST_V: 70
+  response: 18DAF1DB0462900845
+- expected_values:
+    ARIYA_CELL_HIGHEST_V: 71
+  response: 18DAF1DB0462900846
+- expected_values:
+    ARIYA_CELL_HIGHEST_V: 95
+  response: 18DAF1DB046290085E

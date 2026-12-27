@@ -1,0 +1,11 @@
+command_id: DADB.DAF1DB.229005|fc=1
+test_cases:
+- expected_values:
+    ARIYA_OPEN_CIRCUIT_V: 360.7
+  response: 18DAF1DB056290050E17
+- expected_values:
+    ARIYA_OPEN_CIRCUIT_V: 360.8
+  response: 18DAF1DB056290050E18
+- expected_values:
+    ARIYA_OPEN_CIRCUIT_V: 361
+  response: 18DAF1DB056290050E1A
