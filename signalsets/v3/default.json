@@ -97,7 +97,7 @@
   ]},
 { "hdr": "DADB", "rax": "DAF1DB", "fcm1": true, "cmd": {"22": "9005"}, "freq": 1, "dbgfilter": { "to": 2023, "from": 2026 },
   "signals": [
-    {"id": "ARIYA_OPEN_CIRCUIT_V", "path": "Battery", "fmt": { "len": 16, "max": 655, "div": 100, "unit": "volts" }, "name": "Open circuit voltage"}
+    {"id": "ARIYA_OPEN_CIRCUIT_V", "path": "Battery", "fmt": { "len": 16, "max": 6553.5, "div": 10, "unit": "volts" }, "name": "Open circuit voltage"}
   ]},
 { "hdr": "DADB", "rax": "DAF1DB", "fcm1": true, "cmd": {"22": "9006"}, "freq": 1, "dbgfilter": { "to": 2023, "from": 2026 },
   "signals": [
