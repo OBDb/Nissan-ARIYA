@@ -15,3 +15,6 @@ test_cases:
 - expected_values:
     ARIYA_HVBAT_V: 361.03125
   response: 18DAF1DB076290060005A420
+- expected_values:
+    ARIYA_HVBAT_V: 377.90625
+  response: 18DAF1DB076290060005E7A0
