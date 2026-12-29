@@ -1,8 +1,14 @@
 command_id: DADA.DAF1DA.2221CC|fc=1
 test_cases:
 - expected_values:
+    ARIYA_DC_BAT_CURRENT: 484.5
+  response: 18DAF1DA056221CC003E
+- expected_values:
     ARIYA_DC_BAT_CURRENT: -15861
   response: 18DAF1DA056221CCFFA4
+- expected_values:
+    ARIYA_DC_BAT_CURRENT: -15882.25
+  response: 18DAF1DA056221CCFFF9
 - expected_values:
     ARIYA_DC_BAT_CURRENT: -15882.5
   response: 18DAF1DA056221CCFFFA

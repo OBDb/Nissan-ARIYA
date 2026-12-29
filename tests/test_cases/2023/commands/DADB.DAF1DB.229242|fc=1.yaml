@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     ARIYA_MODULE_MIN_T: 5
   response: 18DAF1DB0462924205
+- expected_values:
+    ARIYA_MODULE_MIN_T: 12
+  response: 18DAF1DB046292420C

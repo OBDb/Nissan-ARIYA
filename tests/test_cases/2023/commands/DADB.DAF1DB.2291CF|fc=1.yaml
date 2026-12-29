@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     ARIYA_TRACTION_BAT_TOT: 6039070.8125
   response: 18DAF1DB076291CF8B84C3DA
+- expected_values:
+    ARIYA_TRACTION_BAT_TOT: 6072141.34375
+  response: 18DAF1DB076291CF8B94E9AB

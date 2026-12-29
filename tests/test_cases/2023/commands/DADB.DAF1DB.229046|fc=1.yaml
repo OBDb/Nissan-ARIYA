@@ -15,3 +15,9 @@ test_cases:
 - expected_values:
     ARIYA_HVBAT_CELL_37_V: 3.7627
   response: 18DAF1DB056290460F0D
+- expected_values:
+    ARIYA_HVBAT_CELL_37_V: 3.93653
+  response: 18DAF1DB056290460FBF
+- expected_values:
+    ARIYA_HVBAT_CELL_37_V: 3.94336
+  response: 18DAF1DB056290460FC6

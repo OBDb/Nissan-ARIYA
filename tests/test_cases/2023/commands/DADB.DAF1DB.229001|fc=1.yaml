@@ -9,3 +9,9 @@ test_cases:
 - expected_values:
     ARIYA_TRACTION_BAT_SOC: 54.96
   response: 18DAF1DB0562900116A4
+- expected_values:
+    ARIYA_TRACTION_BAT_SOC: 72.71
+  response: 18DAF1DB056290011D93
+- expected_values:
+    ARIYA_TRACTION_BAT_SOC: 72.92
+  response: 18DAF1DB056290011DA8

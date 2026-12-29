@@ -21,3 +21,9 @@ test_cases:
 - expected_values:
     ARIYA_COMPUTER_POWER_SUP: 12.28419
   response: 18DAF1DB056290113123
+- expected_values:
+    ARIYA_COMPUTER_POWER_SUP: 12.28809
+  response: 18DAF1DB056290113127
+- expected_values:
+    ARIYA_COMPUTER_POWER_SUP: 12.30567
+  response: 18DAF1DB056290113139

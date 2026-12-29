@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     ARIYA_MODULE_T_NUMBER_4: 13
   response: 18DAF1DB056291340350
+- expected_values:
+    ARIYA_MODULE_T_NUMBER_4: 13.4375
+  response: 18DAF1DB056291340357
