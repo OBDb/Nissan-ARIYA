@@ -12,3 +12,9 @@ test_cases:
 - expected_values:
     ARIYA_DC_BAT_V: 361
   response: 18DAF1DA056220FE0E1A
+- expected_values:
+    ARIYA_DC_BAT_V: 378
+  response: 18DAF1DA056220FE0EC4
+- expected_values:
+    ARIYA_DC_BAT_V: 378.1
+  response: 18DAF1DA056220FE0EC5

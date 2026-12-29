@@ -9,3 +9,9 @@ test_cases:
 - expected_values:
     ARIYA_OPEN_CIRCUIT_V: 361
   response: 18DAF1DB056290050E1A
+- expected_values:
+    ARIYA_OPEN_CIRCUIT_V: 378
+  response: 18DAF1DB056290050EC4
+- expected_values:
+    ARIYA_OPEN_CIRCUIT_V: 378.5
+  response: 18DAF1DB056290050EC9

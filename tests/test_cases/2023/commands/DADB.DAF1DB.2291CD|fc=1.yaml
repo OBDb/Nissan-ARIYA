@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     ARIYA_TRACTION_BAT_INPUT_T: 13.9375
   response: 18DAF1DB056291CD035F
+- expected_values:
+    ARIYA_TRACTION_BAT_INPUT_T: 15.9375
+  response: 18DAF1DB056291CD037F

@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     ARIYA_TRACTION_BAT_MAX_T: 13
   response: 18DAF1DB056290140350
+- expected_values:
+    ARIYA_TRACTION_BAT_MAX_T: 13.4375
+  response: 18DAF1DB056290140357

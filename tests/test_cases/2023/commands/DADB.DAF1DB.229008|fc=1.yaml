@@ -13,6 +13,9 @@ test_cases:
     ARIYA_CELL_HIGHEST_V: 36
   response: 18DAF1DB0462900823
 - expected_values:
+    ARIYA_CELL_HIGHEST_V: 58
+  response: 18DAF1DB0462900839
+- expected_values:
     ARIYA_CELL_HIGHEST_V: 70
   response: 18DAF1DB0462900845
 - expected_values:

@@ -12,3 +12,9 @@ test_cases:
 - expected_values:
     ARIYA_HIGHEST_CELL_V_LEVEL: 3.76465
   response: 18DAF1DB056290070F0F
+- expected_values:
+    ARIYA_HIGHEST_CELL_V_LEVEL: 3.94141
+  response: 18DAF1DB056290070FC4
+- expected_values:
+    ARIYA_HIGHEST_CELL_V_LEVEL: 3.95801
+  response: 18DAF1DB056290070FD5

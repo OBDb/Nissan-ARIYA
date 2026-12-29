@@ -12,3 +12,9 @@ test_cases:
 - expected_values:
     ARIYA_ABS_TIME_SINCE_FIRST: 1814735
   response: 18DAF1DB066292611BB0CF
+- expected_values:
+    ARIYA_ABS_TIME_SINCE_FIRST: 1815710
+  response: 18DAF1DB066292611BB49E
+- expected_values:
+    ARIYA_ABS_TIME_SINCE_FIRST: 1815712
+  response: 18DAF1DB066292611BB4A0
