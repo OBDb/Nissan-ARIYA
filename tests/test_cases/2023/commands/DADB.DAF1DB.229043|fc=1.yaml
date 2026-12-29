@@ -4,14 +4,8 @@ test_cases:
     ARIYA_HVBAT_CELL_34_V: 3.75781
   response: 18DAF1DB056290430F08
 - expected_values:
-    ARIYA_HVBAT_CELL_34_V: 3.76074
-  response: 18DAF1DB056290430F0B
-- expected_values:
-    ARIYA_HVBAT_CELL_34_V: 3.76172
-  response: 18DAF1DB056290430F0C
-- expected_values:
-    ARIYA_HVBAT_CELL_34_V: 3.93848
-  response: 18DAF1DB056290430FC1
-- expected_values:
     ARIYA_HVBAT_CELL_34_V: 3.94629
   response: 18DAF1DB056290430FC9
+- expected_values:
+    ARIYA_HVBAT_CELL_34_V: 4.00684
+  response: 18DAF1DB056290431007
